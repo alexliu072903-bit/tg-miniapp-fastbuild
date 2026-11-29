@@ -1,0 +1,11 @@
+:root { font-family: system-ui, sans-serif; color: #15221d; background: #fff; }
+body { margin: 0; }
+main { max-width: 42rem; margin: 0 auto; padding: 1.5rem; overflow-wrap: anywhere; }
+nav, main > div { display: flex; flex-wrap: wrap; gap: .75rem; }
+h1 { line-height: 1.2; }
+p { line-height: 1.7; }
+button { margin-block: .5rem; padding: .65rem .9rem; border: 1px solid #b8c5be; border-radius: .4rem; color: inherit; background: #f1f6f3; cursor: pointer; font: inherit; }
+button:disabled { cursor: wait; }
+button[aria-pressed="true"] { border-color: #26764f; }
+a { color: #226945; }
+:focus-visible { outline: 2px solid #226945; outline-offset: 3px; }
